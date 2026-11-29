@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3614,
+  "races": 3616,
   "fav_win": 0.569,
   "pick_hit": 0.254,
-  "pick_return": 0.78,
+  "pick_return": 0.779,
   "bet_races": 554,
   "bet_pnl": -15460
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 966,
+  "races": 968,
   "fav_win": 0.586,
-  "pick_hit": 0.266,
-  "pick_return": 0.834,
+  "pick_hit": 0.265,
+  "pick_return": 0.833,
   "bet_races": 178,
   "bet_pnl": -4860
  },
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 885,
+  "races": 887,
   "fav_win": 0.372,
-  "pick_hit": 0.179,
-  "pick_return": 0.806,
+  "pick_hit": 0.178,
+  "pick_return": 0.804,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3150,
+  "races": 3151,
   "fav_win": 0.593,
   "pick_hit": 0.266,
   "pick_return": 0.785,
@@ -132,20 +132,20 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 464,
-  "fav_win": 0.407,
-  "pick_hit": 0.175,
-  "pick_return": 0.744,
+  "races": 465,
+  "fav_win": 0.406,
+  "pick_hit": 0.174,
+  "pick_return": 0.743,
   "bet_races": 37,
   "bet_pnl": -2940
  },
  {
   "axis": "場",
   "name": "大村",
-  "races": 235,
-  "fav_win": 0.668,
-  "pick_hit": 0.319,
-  "pick_return": 0.85,
+  "races": 236,
+  "fav_win": 0.665,
+  "pick_hit": 0.318,
+  "pick_return": 0.847,
   "bet_races": 47,
   "bet_pnl": 300
  },
@@ -372,10 +372,10 @@
  {
   "axis": "場",
   "name": "若松",
-  "races": 87,
-  "fav_win": 0.517,
-  "pick_hit": 0.299,
-  "pick_return": 0.821,
+  "races": 88,
+  "fav_win": 0.523,
+  "pick_hit": 0.295,
+  "pick_return": 0.811,
   "bet_races": 16,
   "bet_pnl": -830
  }
