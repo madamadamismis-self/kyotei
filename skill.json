@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3606,
+  "races": 3608,
   "fav_win": 0.57,
   "pick_hit": 0.254,
-  "pick_return": 0.78,
+  "pick_return": 0.779,
   "bet_races": 553,
   "bet_pnl": -15360
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 958,
-  "fav_win": 0.587,
+  "races": 960,
+  "fav_win": 0.588,
   "pick_hit": 0.266,
-  "pick_return": 0.834,
+  "pick_return": 0.833,
   "bet_races": 177,
   "bet_pnl": -4760
  },
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1659,
+  "races": 1660,
   "fav_win": 0.708,
   "pick_hit": 0.305,
-  "pick_return": 0.792,
+  "pick_return": 0.791,
   "bet_races": 323,
   "bet_pnl": -10200
  },
@@ -112,19 +112,19 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 883,
-  "fav_win": 0.371,
+  "races": 884,
+  "fav_win": 0.372,
   "pick_hit": 0.179,
-  "pick_return": 0.808,
+  "pick_return": 0.807,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3145,
+  "races": 3147,
   "fav_win": 0.593,
-  "pick_hit": 0.266,
+  "pick_hit": 0.265,
   "pick_return": 0.784,
   "bet_races": 516,
   "bet_pnl": -12420
@@ -172,10 +172,10 @@
  {
   "axis": "場",
   "name": "桐生",
-  "races": 194,
-  "fav_win": 0.5,
-  "pick_hit": 0.216,
-  "pick_return": 0.628,
+  "races": 195,
+  "fav_win": 0.503,
+  "pick_hit": 0.215,
+  "pick_return": 0.625,
   "bet_races": 6,
   "bet_pnl": -20
  },
@@ -191,6 +191,16 @@
  },
  {
   "axis": "場",
+  "name": "常滑",
+  "races": 177,
+  "fav_win": 0.667,
+  "pick_hit": 0.271,
+  "pick_return": 0.759,
+  "bet_races": 35,
+  "bet_pnl": -1980
+ },
+ {
+  "axis": "場",
   "name": "丸亀",
   "races": 177,
   "fav_win": 0.554,
@@ -198,16 +208,6 @@
   "pick_return": 0.742,
   "bet_races": 19,
   "bet_pnl": -250
- },
- {
-  "axis": "場",
-  "name": "常滑",
-  "races": 176,
-  "fav_win": 0.665,
-  "pick_hit": 0.273,
-  "pick_return": 0.763,
-  "bet_races": 35,
-  "bet_pnl": -1980
  },
  {
   "axis": "場",
