@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3674,
+  "races": 3677,
   "fav_win": 0.571,
   "pick_hit": 0.254,
-  "pick_return": 0.778,
-  "bet_races": 566,
-  "bet_pnl": -15630
+  "pick_return": 0.777,
+  "bet_races": 567,
+  "bet_pnl": -15730
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1026,
-  "fav_win": 0.592,
-  "pick_hit": 0.267,
-  "pick_return": 0.825,
-  "bet_races": 190,
-  "bet_pnl": -5030
+  "races": 1029,
+  "fav_win": 0.591,
+  "pick_hit": 0.266,
+  "pick_return": 0.823,
+  "bet_races": 191,
+  "bet_pnl": -5130
  },
  {
   "axis": "使ったモデル",
@@ -42,12 +42,12 @@
  {
   "axis": "買った券種",
   "name": "2連複",
-  "races": 234,
-  "fav_win": 0.675,
-  "pick_hit": 0.329,
-  "pick_return": 0.925,
-  "bet_races": 234,
-  "bet_pnl": -7070
+  "races": 235,
+  "fav_win": 0.677,
+  "pick_hit": 0.328,
+  "pick_return": 0.921,
+  "bet_races": 235,
+  "bet_pnl": -7170
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1694,
+  "races": 1697,
   "fav_win": 0.708,
   "pick_hit": 0.305,
-  "pick_return": 0.79,
-  "bet_races": 331,
-  "bet_pnl": -10460
+  "pick_return": 0.788,
+  "bet_races": 332,
+  "bet_pnl": -10560
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3201,
-  "fav_win": 0.595,
+  "races": 3204,
+  "fav_win": 0.594,
   "pick_hit": 0.266,
-  "pick_return": 0.784,
-  "bet_races": 529,
-  "bet_pnl": -12690
+  "pick_return": 0.783,
+  "bet_races": 530,
+  "bet_pnl": -12790
  },
  {
   "axis": "本命の枠",
@@ -242,10 +242,10 @@
  {
   "axis": "場",
   "name": "鳴門",
-  "races": 157,
-  "fav_win": 0.516,
-  "pick_hit": 0.268,
-  "pick_return": 0.923,
+  "races": 158,
+  "fav_win": 0.513,
+  "pick_hit": 0.266,
+  "pick_return": 0.917,
   "bet_races": 12,
   "bet_pnl": -570
  },
@@ -322,20 +322,20 @@
  {
   "axis": "場",
   "name": "浜名湖",
-  "races": 125,
-  "fav_win": 0.552,
-  "pick_hit": 0.2,
-  "pick_return": 0.655,
-  "bet_races": 30,
-  "bet_pnl": 30
+  "races": 126,
+  "fav_win": 0.556,
+  "pick_hit": 0.198,
+  "pick_return": 0.65,
+  "bet_races": 31,
+  "bet_pnl": -70
  },
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 124,
-  "fav_win": 0.508,
-  "pick_hit": 0.234,
-  "pick_return": 0.744,
+  "races": 125,
+  "fav_win": 0.504,
+  "pick_hit": 0.232,
+  "pick_return": 0.738,
   "bet_races": 22,
   "bet_pnl": -510
  },
