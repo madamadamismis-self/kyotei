@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3722,
+  "races": 3724,
   "fav_win": 0.573,
   "pick_hit": 0.256,
   "pick_return": 0.783,
-  "bet_races": 573,
-  "bet_pnl": -16530
+  "bet_races": 574,
+  "bet_pnl": -16630
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1074,
+  "races": 1076,
   "fav_win": 0.597,
   "pick_hit": 0.27,
   "pick_return": 0.839,
-  "bet_races": 197,
-  "bet_pnl": -5930
+  "bet_races": 198,
+  "bet_pnl": -6030
  },
  {
   "axis": "使ったモデル",
@@ -52,12 +52,12 @@
  {
   "axis": "買った券種",
   "name": "2連単",
-  "races": 216,
-  "fav_win": 0.634,
-  "pick_hit": 0.273,
-  "pick_return": 0.701,
-  "bet_races": 216,
-  "bet_pnl": -2030
+  "races": 217,
+  "fav_win": 0.631,
+  "pick_hit": 0.272,
+  "pick_return": 0.698,
+  "bet_races": 217,
+  "bet_pnl": -2130
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1717,
+  "races": 1719,
   "fav_win": 0.709,
   "pick_hit": 0.305,
   "pick_return": 0.79,
-  "bet_races": 336,
-  "bet_pnl": -10960
+  "bet_races": 337,
+  "bet_pnl": -11060
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3241,
+  "races": 3243,
   "fav_win": 0.596,
   "pick_hit": 0.268,
   "pick_return": 0.787,
-  "bet_races": 536,
-  "bet_pnl": -13590
+  "bet_races": 537,
+  "bet_pnl": -13690
  },
  {
   "axis": "本命の枠",
@@ -142,10 +142,10 @@
  {
   "axis": "場",
   "name": "大村",
-  "races": 250,
-  "fav_win": 0.68,
-  "pick_hit": 0.316,
-  "pick_return": 0.832,
+  "races": 251,
+  "fav_win": 0.681,
+  "pick_hit": 0.319,
+  "pick_return": 0.837,
   "bet_races": 48,
   "bet_pnl": 200
  },
@@ -342,12 +342,12 @@
  {
   "axis": "場",
   "name": "下関",
-  "races": 108,
-  "fav_win": 0.713,
-  "pick_hit": 0.407,
-  "pick_return": 1.191,
-  "bet_races": 11,
-  "bet_pnl": -70
+  "races": 109,
+  "fav_win": 0.706,
+  "pick_hit": 0.404,
+  "pick_return": 1.18,
+  "bet_races": 12,
+  "bet_pnl": -170
  },
  {
   "axis": "場",
