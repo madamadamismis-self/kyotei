@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3810,
+  "races": 3811,
   "fav_win": 0.574,
   "pick_hit": 0.256,
   "pick_return": 0.78,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1162,
+  "races": 1163,
   "fav_win": 0.598,
   "pick_hit": 0.269,
-  "pick_return": 0.826,
+  "pick_return": 0.825,
   "bet_races": 204,
   "bet_pnl": -6550
  },
@@ -92,7 +92,7 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1765,
+  "races": 1766,
   "fav_win": 0.708,
   "pick_hit": 0.305,
   "pick_return": 0.785,
@@ -122,7 +122,7 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3320,
+  "races": 3321,
   "fav_win": 0.597,
   "pick_hit": 0.268,
   "pick_return": 0.786,
@@ -152,10 +152,10 @@
  {
   "axis": "場",
   "name": "桐生",
-  "races": 224,
-  "fav_win": 0.504,
-  "pick_hit": 0.237,
-  "pick_return": 0.693,
+  "races": 225,
+  "fav_win": 0.502,
+  "pick_hit": 0.236,
+  "pick_return": 0.69,
   "bet_races": 10,
   "bet_pnl": -240
  },
