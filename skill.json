@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3937,
+  "races": 3938,
   "fav_win": 0.576,
   "pick_hit": 0.258,
   "pick_return": 0.783,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1289,
+  "races": 1290,
   "fav_win": 0.602,
   "pick_hit": 0.275,
-  "pick_return": 0.831,
+  "pick_return": 0.83,
   "bet_races": 223,
   "bet_pnl": -4480
  },
@@ -92,7 +92,7 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1828,
+  "races": 1829,
   "fav_win": 0.71,
   "pick_hit": 0.308,
   "pick_return": 0.787,
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3432,
+  "races": 3433,
   "fav_win": 0.599,
   "pick_hit": 0.271,
-  "pick_return": 0.79,
+  "pick_return": 0.789,
   "bet_races": 562,
   "bet_pnl": -12140
  },
@@ -322,10 +322,10 @@
  {
   "axis": "場",
   "name": "唐津",
-  "races": 130,
-  "fav_win": 0.646,
-  "pick_hit": 0.285,
-  "pick_return": 0.729,
+  "races": 131,
+  "fav_win": 0.649,
+  "pick_hit": 0.282,
+  "pick_return": 0.724,
   "bet_races": 10,
   "bet_pnl": -90
  },
