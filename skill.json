@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3896,
-  "fav_win": 0.575,
+  "races": 3899,
+  "fav_win": 0.576,
   "pick_hit": 0.257,
   "pick_return": 0.782,
-  "bet_races": 592,
-  "bet_pnl": -15650
+  "bet_races": 593,
+  "bet_pnl": -15750
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1248,
-  "fav_win": 0.601,
+  "races": 1251,
+  "fav_win": 0.602,
   "pick_hit": 0.273,
   "pick_return": 0.83,
-  "bet_races": 216,
-  "bet_pnl": -5050
+  "bet_races": 217,
+  "bet_pnl": -5150
  },
  {
   "axis": "使ったモデル",
@@ -52,12 +52,12 @@
  {
   "axis": "買った券種",
   "name": "2連単",
-  "races": 225,
-  "fav_win": 0.631,
-  "pick_hit": 0.28,
-  "pick_return": 0.707,
-  "bet_races": 225,
-  "bet_pnl": -1990
+  "races": 226,
+  "fav_win": 0.633,
+  "pick_hit": 0.283,
+  "pick_return": 0.714,
+  "bet_races": 226,
+  "bet_pnl": -2090
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1812,
-  "fav_win": 0.709,
+  "races": 1815,
+  "fav_win": 0.71,
   "pick_hit": 0.307,
   "pick_return": 0.785,
-  "bet_races": 350,
-  "bet_pnl": -11240
+  "bet_races": 351,
+  "bet_pnl": -11340
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3400,
+  "races": 3403,
   "fav_win": 0.599,
   "pick_hit": 0.27,
   "pick_return": 0.789,
-  "bet_races": 555,
-  "bet_pnl": -12710
+  "bet_races": 556,
+  "bet_pnl": -12810
  },
  {
   "axis": "本命の枠",
@@ -292,20 +292,20 @@
  {
   "axis": "場",
   "name": "浜名湖",
-  "races": 142,
-  "fav_win": 0.592,
-  "pick_hit": 0.218,
-  "pick_return": 0.696,
+  "races": 143,
+  "fav_win": 0.594,
+  "pick_hit": 0.217,
+  "pick_return": 0.692,
   "bet_races": 35,
   "bet_pnl": -90
  },
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 140,
-  "fav_win": 0.529,
-  "pick_hit": 0.243,
-  "pick_return": 0.739,
+  "races": 141,
+  "fav_win": 0.532,
+  "pick_hit": 0.241,
+  "pick_return": 0.734,
   "bet_races": 25,
   "bet_pnl": 130
  },
@@ -362,12 +362,12 @@
  {
   "axis": "場",
   "name": "若松",
-  "races": 107,
-  "fav_win": 0.523,
-  "pick_hit": 0.29,
-  "pick_return": 0.785,
-  "bet_races": 19,
-  "bet_pnl": -590
+  "races": 108,
+  "fav_win": 0.528,
+  "pick_hit": 0.296,
+  "pick_return": 0.8,
+  "bet_races": 20,
+  "bet_pnl": -690
  },
  {
   "axis": "場",
