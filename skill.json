@@ -2,9 +2,9 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3885,
+  "races": 3886,
   "fav_win": 0.575,
-  "pick_hit": 0.256,
+  "pick_hit": 0.257,
   "pick_return": 0.781,
   "bet_races": 589,
   "bet_pnl": -16010
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1237,
+  "races": 1238,
   "fav_win": 0.599,
   "pick_hit": 0.271,
-  "pick_return": 0.826,
+  "pick_return": 0.827,
   "bet_races": 213,
   "bet_pnl": -5410
  },
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1802,
+  "races": 1803,
   "fav_win": 0.709,
   "pick_hit": 0.306,
-  "pick_return": 0.783,
+  "pick_return": 0.784,
   "bet_races": 347,
   "bet_pnl": -11600
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3389,
+  "races": 3390,
   "fav_win": 0.598,
   "pick_hit": 0.269,
-  "pick_return": 0.787,
+  "pick_return": 0.788,
   "bet_races": 552,
   "bet_pnl": -13070
  },
@@ -222,10 +222,10 @@
  {
   "axis": "場",
   "name": "尼崎",
-  "races": 173,
-  "fav_win": 0.642,
-  "pick_hit": 0.295,
-  "pick_return": 0.8,
+  "races": 174,
+  "fav_win": 0.644,
+  "pick_hit": 0.299,
+  "pick_return": 0.811,
   "bet_races": 37,
   "bet_pnl": -2130
  },
