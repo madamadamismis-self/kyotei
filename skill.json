@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3854,
+  "races": 3856,
   "fav_win": 0.574,
   "pick_hit": 0.256,
-  "pick_return": 0.779,
+  "pick_return": 0.78,
   "bet_races": 588,
   "bet_pnl": -16290
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1206,
+  "races": 1208,
   "fav_win": 0.599,
-  "pick_hit": 0.27,
-  "pick_return": 0.822,
+  "pick_hit": 0.271,
+  "pick_return": 0.824,
   "bet_races": 212,
   "bet_pnl": -5690
  },
@@ -112,20 +112,20 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 934,
-  "fav_win": 0.384,
-  "pick_hit": 0.181,
-  "pick_return": 0.815,
+  "races": 936,
+  "fav_win": 0.385,
+  "pick_hit": 0.182,
+  "pick_return": 0.819,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3361,
+  "races": 3363,
   "fav_win": 0.597,
   "pick_hit": 0.269,
-  "pick_return": 0.786,
+  "pick_return": 0.787,
   "bet_races": 551,
   "bet_pnl": -13350
  },
@@ -292,20 +292,20 @@
  {
   "axis": "場",
   "name": "浜名湖",
-  "races": 134,
-  "fav_win": 0.575,
-  "pick_hit": 0.209,
-  "pick_return": 0.666,
+  "races": 135,
+  "fav_win": 0.578,
+  "pick_hit": 0.215,
+  "pick_return": 0.697,
   "bet_races": 33,
   "bet_pnl": -270
  },
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 133,
-  "fav_win": 0.526,
-  "pick_hit": 0.233,
-  "pick_return": 0.729,
+  "races": 134,
+  "fav_win": 0.522,
+  "pick_hit": 0.231,
+  "pick_return": 0.724,
   "bet_races": 24,
   "bet_pnl": -430
  },
