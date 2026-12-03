@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 3998,
+  "races": 3999,
   "fav_win": 0.575,
   "pick_hit": 0.258,
   "pick_return": 0.782,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1350,
-  "fav_win": 0.599,
+  "races": 1351,
+  "fav_win": 0.598,
   "pick_hit": 0.274,
-  "pick_return": 0.826,
+  "pick_return": 0.825,
   "bet_races": 237,
   "bet_pnl": -5760
  },
@@ -112,10 +112,10 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 970,
-  "fav_win": 0.386,
+  "races": 971,
+  "fav_win": 0.385,
   "pick_hit": 0.182,
-  "pick_return": 0.82,
+  "pick_return": 0.819,
   "bet_races": 27,
   "bet_pnl": -1620
  },
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 512,
-  "fav_win": 0.416,
+  "races": 513,
+  "fav_win": 0.415,
   "pick_hit": 0.17,
-  "pick_return": 0.73,
+  "pick_return": 0.728,
   "bet_races": 37,
   "bet_pnl": -2940
  },
@@ -282,10 +282,10 @@
  {
   "axis": "場",
   "name": "びわこ",
-  "races": 154,
-  "fav_win": 0.578,
-  "pick_hit": 0.234,
-  "pick_return": 0.885,
+  "races": 155,
+  "fav_win": 0.574,
+  "pick_hit": 0.232,
+  "pick_return": 0.88,
   "bet_races": 26,
   "bet_pnl": -430
  },
