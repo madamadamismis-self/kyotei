@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4075,
+  "races": 4076,
   "fav_win": 0.574,
   "pick_hit": 0.257,
   "pick_return": 0.781,
@@ -22,7 +22,7 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1427,
+  "races": 1428,
   "fav_win": 0.594,
   "pick_hit": 0.271,
   "pick_return": 0.821,
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1887,
+  "races": 1888,
   "fav_win": 0.709,
   "pick_hit": 0.307,
-  "pick_return": 0.788,
+  "pick_return": 0.787,
   "bet_races": 368,
   "bet_pnl": -11420
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3554,
+  "races": 3555,
   "fav_win": 0.597,
   "pick_hit": 0.27,
-  "pick_return": 0.789,
+  "pick_return": 0.788,
   "bet_races": 588,
   "bet_pnl": -14060
  },
@@ -321,6 +321,16 @@
  },
  {
   "axis": "場",
+  "name": "下関",
+  "races": 142,
+  "fav_win": 0.69,
+  "pick_hit": 0.38,
+  "pick_return": 1.133,
+  "bet_races": 18,
+  "bet_pnl": 820
+ },
+ {
+  "axis": "場",
   "name": "徳山",
   "races": 141,
   "fav_win": 0.61,
@@ -328,16 +338,6 @@
   "pick_return": 0.709,
   "bet_races": 21,
   "bet_pnl": 410
- },
- {
-  "axis": "場",
-  "name": "下関",
-  "races": 141,
-  "fav_win": 0.688,
-  "pick_hit": 0.383,
-  "pick_return": 1.141,
-  "bet_races": 18,
-  "bet_pnl": 820
  },
  {
   "axis": "場",
