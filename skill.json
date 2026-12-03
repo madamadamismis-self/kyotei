@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4032,
+  "races": 4035,
   "fav_win": 0.574,
   "pick_hit": 0.258,
-  "pick_return": 0.784,
+  "pick_return": 0.783,
   "bet_races": 620,
   "bet_pnl": -16400
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1384,
+  "races": 1387,
   "fav_win": 0.595,
-  "pick_hit": 0.274,
-  "pick_return": 0.83,
+  "pick_hit": 0.273,
+  "pick_return": 0.828,
   "bet_races": 244,
   "bet_pnl": -5800
  },
@@ -92,20 +92,20 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1863,
+  "races": 1865,
   "fav_win": 0.709,
-  "pick_hit": 0.309,
-  "pick_return": 0.792,
+  "pick_hit": 0.308,
+  "pick_return": 0.791,
   "bet_races": 364,
   "bet_pnl": -10920
  },
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1191,
-  "fav_win": 0.517,
+  "races": 1192,
+  "fav_win": 0.518,
   "pick_hit": 0.24,
-  "pick_return": 0.74,
+  "pick_return": 0.739,
   "bet_races": 229,
   "bet_pnl": -3860
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3516,
+  "races": 3519,
   "fav_win": 0.597,
   "pick_hit": 0.271,
-  "pick_return": 0.791,
+  "pick_return": 0.79,
   "bet_races": 583,
   "bet_pnl": -13460
  },
@@ -262,10 +262,10 @@
  {
   "axis": "場",
   "name": "戸田",
-  "races": 161,
-  "fav_win": 0.478,
-  "pick_hit": 0.217,
-  "pick_return": 0.904,
+  "races": 162,
+  "fav_win": 0.475,
+  "pick_hit": 0.216,
+  "pick_return": 0.898,
   "bet_races": 13,
   "bet_pnl": -790
  },
@@ -302,10 +302,10 @@
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 152,
-  "fav_win": 0.52,
-  "pick_hit": 0.243,
-  "pick_return": 0.75,
+  "races": 153,
+  "fav_win": 0.523,
+  "pick_hit": 0.242,
+  "pick_return": 0.745,
   "bet_races": 27,
   "bet_pnl": -70
  },
@@ -352,10 +352,10 @@
  {
   "axis": "場",
   "name": "住之江",
-  "races": 127,
-  "fav_win": 0.606,
-  "pick_hit": 0.307,
-  "pick_return": 0.843,
+  "races": 128,
+  "fav_win": 0.609,
+  "pick_hit": 0.305,
+  "pick_return": 0.837,
   "bet_races": 17,
   "bet_pnl": -910
  },
