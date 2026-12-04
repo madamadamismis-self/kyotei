@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4180,
+  "races": 4182,
   "fav_win": 0.574,
-  "pick_hit": 0.259,
-  "pick_return": 0.789,
-  "bet_races": 641,
-  "bet_pnl": -17500
+  "pick_hit": 0.258,
+  "pick_return": 0.788,
+  "bet_races": 642,
+  "bet_pnl": -17600
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1532,
+  "races": 1534,
   "fav_win": 0.593,
   "pick_hit": 0.274,
-  "pick_return": 0.839,
-  "bet_races": 265,
-  "bet_pnl": -6900
+  "pick_return": 0.837,
+  "bet_races": 266,
+  "bet_pnl": -7000
  },
  {
   "axis": "使ったモデル",
@@ -52,12 +52,12 @@
  {
   "axis": "買った券種",
   "name": "2連単",
-  "races": 246,
-  "fav_win": 0.622,
-  "pick_hit": 0.28,
-  "pick_return": 0.728,
-  "bet_races": 246,
-  "bet_pnl": -2160
+  "races": 247,
+  "fav_win": 0.623,
+  "pick_hit": 0.279,
+  "pick_return": 0.725,
+  "bet_races": 247,
+  "bet_pnl": -2260
  },
  {
   "axis": "買った券種",
@@ -102,12 +102,12 @@
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1234,
+  "races": 1236,
   "fav_win": 0.519,
   "pick_hit": 0.242,
-  "pick_return": 0.753,
-  "bet_races": 239,
-  "bet_pnl": -3890
+  "pick_return": 0.752,
+  "bet_races": 240,
+  "bet_pnl": -3990
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3644,
+  "races": 3646,
   "fav_win": 0.598,
   "pick_hit": 0.272,
   "pick_return": 0.797,
-  "bet_races": 601,
-  "bet_pnl": -14160
+  "bet_races": 602,
+  "bet_pnl": -14260
  },
  {
   "axis": "本命の枠",
@@ -142,10 +142,10 @@
  {
   "axis": "場",
   "name": "大村",
-  "races": 269,
-  "fav_win": 0.669,
-  "pick_hit": 0.312,
-  "pick_return": 0.821,
+  "races": 270,
+  "fav_win": 0.667,
+  "pick_hit": 0.311,
+  "pick_return": 0.818,
   "bet_races": 48,
   "bet_pnl": 200
  },
@@ -362,12 +362,12 @@
  {
   "axis": "場",
   "name": "若松",
-  "races": 128,
-  "fav_win": 0.539,
-  "pick_hit": 0.297,
-  "pick_return": 0.84,
-  "bet_races": 24,
-  "bet_pnl": -1090
+  "races": 129,
+  "fav_win": 0.543,
+  "pick_hit": 0.295,
+  "pick_return": 0.834,
+  "bet_races": 25,
+  "bet_pnl": -1190
  },
  {
   "axis": "場",
