@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4147,
+  "races": 4149,
   "fav_win": 0.574,
   "pick_hit": 0.258,
   "pick_return": 0.785,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1499,
+  "races": 1501,
   "fav_win": 0.592,
-  "pick_hit": 0.273,
-  "pick_return": 0.83,
+  "pick_hit": 0.272,
+  "pick_return": 0.829,
   "bet_races": 260,
   "bet_pnl": -7160
  },
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1911,
-  "fav_win": 0.707,
+  "races": 1912,
+  "fav_win": 0.708,
   "pick_hit": 0.308,
-  "pick_return": 0.789,
+  "pick_return": 0.788,
   "bet_races": 372,
   "bet_pnl": -11690
  },
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1013,
+  "races": 1014,
   "fav_win": 0.389,
-  "pick_hit": 0.184,
-  "pick_return": 0.827,
+  "pick_hit": 0.183,
+  "pick_return": 0.826,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3614,
+  "races": 3615,
   "fav_win": 0.597,
   "pick_hit": 0.271,
   "pick_return": 0.793,
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 533,
-  "fav_win": 0.417,
-  "pick_hit": 0.171,
-  "pick_return": 0.735,
+  "races": 534,
+  "fav_win": 0.416,
+  "pick_hit": 0.17,
+  "pick_return": 0.733,
   "bet_races": 40,
   "bet_pnl": -3340
  },
@@ -202,10 +202,10 @@
  {
   "axis": "場",
   "name": "常滑",
-  "races": 184,
-  "fav_win": 0.658,
-  "pick_hit": 0.261,
-  "pick_return": 0.73,
+  "races": 185,
+  "fav_win": 0.654,
+  "pick_hit": 0.259,
+  "pick_return": 0.726,
   "bet_races": 37,
   "bet_pnl": -2280
  },
@@ -261,6 +261,16 @@
  },
  {
   "axis": "場",
+  "name": "芦屋",
+  "races": 169,
+  "fav_win": 0.663,
+  "pick_hit": 0.278,
+  "pick_return": 0.803,
+  "bet_races": 27,
+  "bet_pnl": -1510
+ },
+ {
+  "axis": "場",
   "name": "戸田",
   "races": 169,
   "fav_win": 0.473,
@@ -268,16 +278,6 @@
   "pick_return": 0.926,
   "bet_races": 15,
   "bet_pnl": -990
- },
- {
-  "axis": "場",
-  "name": "芦屋",
-  "races": 168,
-  "fav_win": 0.661,
-  "pick_hit": 0.28,
-  "pick_return": 0.808,
-  "bet_races": 27,
-  "bet_pnl": -1510
  },
  {
   "axis": "場",
