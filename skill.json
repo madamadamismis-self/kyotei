@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4170,
+  "races": 4173,
   "fav_win": 0.574,
   "pick_hit": 0.259,
-  "pick_return": 0.788,
+  "pick_return": 0.789,
   "bet_races": 639,
   "bet_pnl": -18060
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1522,
+  "races": 1525,
   "fav_win": 0.593,
   "pick_hit": 0.275,
-  "pick_return": 0.837,
+  "pick_return": 0.838,
   "bet_races": 263,
   "bet_pnl": -7460
  },
@@ -92,20 +92,20 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1924,
-  "fav_win": 0.708,
+  "races": 1926,
+  "fav_win": 0.709,
   "pick_hit": 0.309,
-  "pick_return": 0.793,
+  "pick_return": 0.792,
   "bet_races": 374,
   "bet_pnl": -11890
  },
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1230,
+  "races": 1231,
   "fav_win": 0.518,
-  "pick_hit": 0.241,
-  "pick_return": 0.747,
+  "pick_hit": 0.242,
+  "pick_return": 0.75,
   "bet_races": 238,
   "bet_pnl": -4550
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3635,
+  "races": 3638,
   "fav_win": 0.598,
   "pick_hit": 0.272,
-  "pick_return": 0.796,
+  "pick_return": 0.797,
   "bet_races": 599,
   "bet_pnl": -14720
  },
@@ -142,10 +142,10 @@
  {
   "axis": "場",
   "name": "大村",
-  "races": 268,
-  "fav_win": 0.668,
-  "pick_hit": 0.313,
-  "pick_return": 0.824,
+  "races": 269,
+  "fav_win": 0.669,
+  "pick_hit": 0.312,
+  "pick_return": 0.821,
   "bet_races": 48,
   "bet_pnl": 200
  },
@@ -292,10 +292,10 @@
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 162,
-  "fav_win": 0.537,
-  "pick_hit": 0.247,
-  "pick_return": 0.754,
+  "races": 163,
+  "fav_win": 0.54,
+  "pick_hit": 0.252,
+  "pick_return": 0.777,
   "bet_races": 28,
   "bet_pnl": -170
  },
@@ -322,10 +322,10 @@
  {
   "axis": "場",
   "name": "徳山",
-  "races": 149,
-  "fav_win": 0.624,
-  "pick_hit": 0.268,
-  "pick_return": 0.781,
+  "races": 150,
+  "fav_win": 0.627,
+  "pick_hit": 0.267,
+  "pick_return": 0.776,
   "bet_races": 24,
   "bet_pnl": 220
  },
