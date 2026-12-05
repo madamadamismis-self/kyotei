@@ -2,13 +2,13 @@
  {
   "hd": "20261205",
   "initial": 5130,
-  "bankroll": 3930,
-  "pnl": -1200,
+  "bankroll": 3830,
+  "pnl": -1300,
   "in_play": 100,
   "races_total": 168,
-  "races_settled": 134,
-  "races_bet": 11,
+  "races_settled": 136,
+  "races_bet": 12,
   "hits": 0,
-  "updated": "2026-12-05 18:06"
+  "updated": "2026-12-05 18:16"
  }
 ]
