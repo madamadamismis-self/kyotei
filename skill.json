@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4222,
+  "races": 4225,
   "fav_win": 0.573,
   "pick_hit": 0.257,
-  "pick_return": 0.783,
+  "pick_return": 0.784,
   "bet_races": 648,
   "bet_pnl": -18300
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1574,
-  "fav_win": 0.588,
+  "races": 1577,
+  "fav_win": 0.589,
   "pick_hit": 0.269,
-  "pick_return": 0.822,
+  "pick_return": 0.823,
   "bet_races": 272,
   "bet_pnl": -7700
  },
@@ -92,20 +92,20 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1947,
+  "races": 1948,
   "fav_win": 0.707,
   "pick_hit": 0.307,
-  "pick_return": 0.787,
+  "pick_return": 0.788,
   "bet_races": 379,
   "bet_pnl": -12490
  },
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1245,
-  "fav_win": 0.518,
+  "races": 1247,
+  "fav_win": 0.519,
   "pick_hit": 0.241,
-  "pick_return": 0.749,
+  "pick_return": 0.748,
   "bet_races": 242,
   "bet_pnl": -4190
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3679,
+  "races": 3682,
   "fav_win": 0.597,
   "pick_hit": 0.27,
-  "pick_return": 0.792,
+  "pick_return": 0.793,
   "bet_races": 608,
   "bet_pnl": -14960
  },
@@ -212,10 +212,10 @@
  {
   "axis": "場",
   "name": "江戸川",
-  "races": 183,
-  "fav_win": 0.475,
-  "pick_hit": 0.18,
-  "pick_return": 0.743,
+  "races": 184,
+  "fav_win": 0.478,
+  "pick_hit": 0.179,
+  "pick_return": 0.739,
   "bet_races": 33,
   "bet_pnl": 1090
  },
@@ -302,10 +302,10 @@
  {
   "axis": "場",
   "name": "唐津",
-  "races": 159,
-  "fav_win": 0.616,
-  "pick_hit": 0.283,
-  "pick_return": 0.718,
+  "races": 160,
+  "fav_win": 0.619,
+  "pick_hit": 0.281,
+  "pick_return": 0.713,
   "bet_races": 14,
   "bet_pnl": -490
  },
@@ -322,10 +322,10 @@
  {
   "axis": "場",
   "name": "徳山",
-  "races": 152,
-  "fav_win": 0.632,
-  "pick_hit": 0.27,
-  "pick_return": 0.779,
+  "races": 153,
+  "fav_win": 0.634,
+  "pick_hit": 0.275,
+  "pick_return": 0.803,
   "bet_races": 25,
   "bet_pnl": 120
  },
