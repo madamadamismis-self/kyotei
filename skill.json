@@ -2,8 +2,8 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4243,
-  "fav_win": 0.573,
+  "races": 4245,
+  "fav_win": 0.572,
   "pick_hit": 0.257,
   "pick_return": 0.782,
   "bet_races": 649,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1595,
-  "fav_win": 0.588,
+  "races": 1597,
+  "fav_win": 0.587,
   "pick_hit": 0.269,
-  "pick_return": 0.82,
+  "pick_return": 0.819,
   "bet_races": 273,
   "bet_pnl": -7800
  },
@@ -92,9 +92,9 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1954,
-  "fav_win": 0.708,
-  "pick_hit": 0.308,
+  "races": 1955,
+  "fav_win": 0.707,
+  "pick_hit": 0.307,
   "pick_return": 0.788,
   "bet_races": 380,
   "bet_pnl": -12590
@@ -102,8 +102,8 @@
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1254,
-  "fav_win": 0.518,
+  "races": 1255,
+  "fav_win": 0.517,
   "pick_hit": 0.241,
   "pick_return": 0.748,
   "bet_races": 242,
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3699,
-  "fav_win": 0.597,
+  "races": 3701,
+  "fav_win": 0.596,
   "pick_hit": 0.27,
-  "pick_return": 0.792,
+  "pick_return": 0.791,
   "bet_races": 609,
   "bet_pnl": -15060
  },
@@ -231,6 +231,16 @@
  },
  {
   "axis": "場",
+  "name": "戸田",
+  "races": 179,
+  "fav_win": 0.464,
+  "pick_hit": 0.223,
+  "pick_return": 0.955,
+  "bet_races": 17,
+  "bet_pnl": -430
+ },
+ {
+  "axis": "場",
   "name": "尼崎",
   "races": 178,
   "fav_win": 0.64,
@@ -241,13 +251,13 @@
  },
  {
   "axis": "場",
-  "name": "戸田",
-  "races": 178,
-  "fav_win": 0.466,
-  "pick_hit": 0.225,
-  "pick_return": 0.96,
-  "bet_races": 17,
-  "bet_pnl": -430
+  "name": "びわこ",
+  "races": 176,
+  "fav_win": 0.551,
+  "pick_hit": 0.239,
+  "pick_return": 0.896,
+  "bet_races": 27,
+  "bet_pnl": -200
  },
  {
   "axis": "場",
@@ -258,16 +268,6 @@
   "pick_return": 0.777,
   "bet_races": 29,
   "bet_pnl": -1710
- },
- {
-  "axis": "場",
-  "name": "びわこ",
-  "races": 175,
-  "fav_win": 0.554,
-  "pick_hit": 0.24,
-  "pick_return": 0.901,
-  "bet_races": 27,
-  "bet_pnl": -200
  },
  {
   "axis": "場",
