@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4260,
+  "races": 4264,
   "fav_win": 0.572,
   "pick_hit": 0.257,
   "pick_return": 0.782,
-  "bet_races": 651,
-  "bet_pnl": -18700
+  "bet_races": 653,
+  "bet_pnl": -18900
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1612,
-  "fav_win": 0.587,
-  "pick_hit": 0.269,
-  "pick_return": 0.819,
-  "bet_races": 275,
-  "bet_pnl": -8100
+  "races": 1616,
+  "fav_win": 0.586,
+  "pick_hit": 0.268,
+  "pick_return": 0.817,
+  "bet_races": 277,
+  "bet_pnl": -8300
  },
  {
   "axis": "使ったモデル",
@@ -52,12 +52,12 @@
  {
   "axis": "買った券種",
   "name": "2連単",
-  "races": 252,
-  "fav_win": 0.623,
-  "pick_hit": 0.274,
-  "pick_return": 0.71,
-  "bet_races": 252,
-  "bet_pnl": -2860
+  "races": 254,
+  "fav_win": 0.622,
+  "pick_hit": 0.272,
+  "pick_return": 0.705,
+  "bet_races": 254,
+  "bet_pnl": -3060
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1964,
+  "races": 1967,
   "fav_win": 0.707,
   "pick_hit": 0.307,
-  "pick_return": 0.787,
-  "bet_races": 380,
-  "bet_pnl": -12590
+  "pick_return": 0.785,
+  "bet_races": 382,
+  "bet_pnl": -12790
  },
  {
   "axis": "本命の強さ",
@@ -112,7 +112,7 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1038,
+  "races": 1039,
   "fav_win": 0.384,
   "pick_hit": 0.182,
   "pick_return": 0.818,
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3715,
+  "races": 3719,
   "fav_win": 0.596,
-  "pick_hit": 0.27,
-  "pick_return": 0.79,
-  "bet_races": 611,
-  "bet_pnl": -15360
+  "pick_hit": 0.269,
+  "pick_return": 0.789,
+  "bet_races": 613,
+  "bet_pnl": -15560
  },
  {
   "axis": "本命の枠",
@@ -172,10 +172,10 @@
  {
   "axis": "場",
   "name": "福岡",
-  "races": 216,
-  "fav_win": 0.565,
-  "pick_hit": 0.25,
-  "pick_return": 0.705,
+  "races": 217,
+  "fav_win": 0.562,
+  "pick_hit": 0.249,
+  "pick_return": 0.702,
   "bet_races": 33,
   "bet_pnl": -630
  },
@@ -232,10 +232,10 @@
  {
   "axis": "場",
   "name": "戸田",
-  "races": 180,
-  "fav_win": 0.461,
-  "pick_hit": 0.222,
-  "pick_return": 0.95,
+  "races": 181,
+  "fav_win": 0.459,
+  "pick_hit": 0.221,
+  "pick_return": 0.945,
   "bet_races": 18,
   "bet_pnl": -630
  },
@@ -342,22 +342,22 @@
  {
   "axis": "場",
   "name": "住之江",
-  "races": 145,
-  "fav_win": 0.6,
-  "pick_hit": 0.283,
-  "pick_return": 0.806,
-  "bet_races": 19,
-  "bet_pnl": -1210
+  "races": 146,
+  "fav_win": 0.596,
+  "pick_hit": 0.281,
+  "pick_return": 0.8,
+  "bet_races": 20,
+  "bet_pnl": -1310
  },
  {
   "axis": "場",
   "name": "若松",
-  "races": 134,
-  "fav_win": 0.537,
-  "pick_hit": 0.291,
-  "pick_return": 0.814,
-  "bet_races": 26,
-  "bet_pnl": -1390
+  "races": 135,
+  "fav_win": 0.541,
+  "pick_hit": 0.289,
+  "pick_return": 0.808,
+  "bet_races": 27,
+  "bet_pnl": -1490
  },
  {
   "axis": "場",
