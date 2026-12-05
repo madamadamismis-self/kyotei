@@ -2,12 +2,12 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4276,
+  "races": 4277,
   "fav_win": 0.572,
-  "pick_hit": 0.257,
+  "pick_hit": 0.256,
   "pick_return": 0.781,
-  "bet_races": 653,
-  "bet_pnl": -18900
+  "bet_races": 654,
+  "bet_pnl": -19100
  },
  {
   "axis": "使ったモデル",
@@ -22,12 +22,12 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1628,
+  "races": 1629,
   "fav_win": 0.586,
   "pick_hit": 0.268,
   "pick_return": 0.816,
-  "bet_races": 277,
-  "bet_pnl": -8300
+  "bet_races": 278,
+  "bet_pnl": -8500
  },
  {
   "axis": "使ったモデル",
@@ -42,12 +42,12 @@
  {
   "axis": "買った券種",
   "name": "2連複",
-  "races": 274,
-  "fav_win": 0.675,
-  "pick_hit": 0.343,
-  "pick_return": 0.971,
-  "bet_races": 274,
-  "bet_pnl": -8390
+  "races": 275,
+  "fav_win": 0.676,
+  "pick_hit": 0.342,
+  "pick_return": 0.967,
+  "bet_races": 275,
+  "bet_pnl": -8590
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1972,
+  "races": 1973,
   "fav_win": 0.707,
   "pick_hit": 0.307,
-  "pick_return": 0.788,
-  "bet_races": 382,
-  "bet_pnl": -12790
+  "pick_return": 0.787,
+  "bet_races": 383,
+  "bet_pnl": -12990
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3730,
+  "races": 3731,
   "fav_win": 0.596,
   "pick_hit": 0.269,
   "pick_return": 0.789,
-  "bet_races": 613,
-  "bet_pnl": -15560
+  "bet_races": 614,
+  "bet_pnl": -15760
  },
  {
   "axis": "本命の枠",
@@ -142,12 +142,12 @@
  {
   "axis": "場",
   "name": "大村",
-  "races": 276,
-  "fav_win": 0.667,
-  "pick_hit": 0.308,
-  "pick_return": 0.807,
-  "bet_races": 48,
-  "bet_pnl": 200
+  "races": 277,
+  "fav_win": 0.668,
+  "pick_hit": 0.307,
+  "pick_return": 0.804,
+  "bet_races": 49,
+  "bet_pnl": 0
  },
  {
   "axis": "場",
