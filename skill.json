@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4264,
+  "races": 4267,
   "fav_win": 0.572,
   "pick_hit": 0.257,
   "pick_return": 0.782,
@@ -22,7 +22,7 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1616,
+  "races": 1619,
   "fav_win": 0.586,
   "pick_hit": 0.268,
   "pick_return": 0.817,
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 1967,
+  "races": 1969,
   "fav_win": 0.707,
   "pick_hit": 0.307,
-  "pick_return": 0.785,
+  "pick_return": 0.786,
   "bet_races": 382,
   "bet_pnl": -12790
  },
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1039,
+  "races": 1040,
   "fav_win": 0.384,
   "pick_hit": 0.182,
-  "pick_return": 0.818,
+  "pick_return": 0.817,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3719,
+  "races": 3722,
   "fav_win": 0.596,
   "pick_hit": 0.269,
   "pick_return": 0.789,
@@ -202,20 +202,20 @@
  {
   "axis": "場",
   "name": "常滑",
-  "races": 195,
-  "fav_win": 0.641,
-  "pick_hit": 0.251,
-  "pick_return": 0.698,
+  "races": 196,
+  "fav_win": 0.643,
+  "pick_hit": 0.25,
+  "pick_return": 0.695,
   "bet_races": 39,
   "bet_pnl": -2480
  },
  {
   "axis": "場",
   "name": "江戸川",
-  "races": 188,
-  "fav_win": 0.473,
-  "pick_hit": 0.181,
-  "pick_return": 0.739,
+  "races": 189,
+  "fav_win": 0.471,
+  "pick_hit": 0.18,
+  "pick_return": 0.735,
   "bet_races": 33,
   "bet_pnl": 1090
  },
@@ -241,6 +241,16 @@
  },
  {
   "axis": "場",
+  "name": "びわこ",
+  "races": 178,
+  "fav_win": 0.551,
+  "pick_hit": 0.242,
+  "pick_return": 0.899,
+  "bet_races": 27,
+  "bet_pnl": -200
+ },
+ {
+  "axis": "場",
   "name": "尼崎",
   "races": 178,
   "fav_win": 0.64,
@@ -248,16 +258,6 @@
   "pick_return": 0.802,
   "bet_races": 37,
   "bet_pnl": -2130
- },
- {
-  "axis": "場",
-  "name": "びわこ",
-  "races": 177,
-  "fav_win": 0.548,
-  "pick_hit": 0.237,
-  "pick_return": 0.891,
-  "bet_races": 27,
-  "bet_pnl": -200
  },
  {
   "axis": "場",
