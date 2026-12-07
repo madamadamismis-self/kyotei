@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4494,
-  "fav_win": 0.573,
+  "races": 4496,
+  "fav_win": 0.574,
   "pick_hit": 0.256,
-  "pick_return": 0.778,
+  "pick_return": 0.78,
   "bet_races": 673,
   "bet_pnl": -18550
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1846,
+  "races": 1848,
   "fav_win": 0.588,
-  "pick_hit": 0.265,
-  "pick_return": 0.805,
+  "pick_hit": 0.266,
+  "pick_return": 0.808,
   "bet_races": 297,
   "bet_pnl": -7950
  },
@@ -92,20 +92,20 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2073,
+  "races": 2074,
   "fav_win": 0.705,
-  "pick_hit": 0.306,
-  "pick_return": 0.784,
+  "pick_hit": 0.307,
+  "pick_return": 0.786,
   "bet_races": 391,
   "bet_pnl": -12950
  },
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1341,
+  "races": 1342,
   "fav_win": 0.522,
   "pick_hit": 0.242,
-  "pick_return": 0.749,
+  "pick_return": 0.751,
   "bet_races": 255,
   "bet_pnl": -3980
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3924,
-  "fav_win": 0.597,
+  "races": 3926,
+  "fav_win": 0.598,
   "pick_hit": 0.269,
-  "pick_return": 0.787,
+  "pick_return": 0.789,
   "bet_races": 631,
   "bet_pnl": -15400
  },
@@ -152,10 +152,10 @@
  {
   "axis": "場",
   "name": "宮島",
-  "races": 237,
-  "fav_win": 0.586,
-  "pick_hit": 0.295,
-  "pick_return": 0.807,
+  "races": 238,
+  "fav_win": 0.588,
+  "pick_hit": 0.298,
+  "pick_return": 0.819,
   "bet_races": 41,
   "bet_pnl": -1670
  },
@@ -172,10 +172,10 @@
  {
   "axis": "場",
   "name": "福岡",
-  "races": 230,
-  "fav_win": 0.57,
-  "pick_hit": 0.248,
-  "pick_return": 0.727,
+  "races": 231,
+  "fav_win": 0.571,
+  "pick_hit": 0.251,
+  "pick_return": 0.742,
   "bet_races": 37,
   "bet_pnl": -820
  },
