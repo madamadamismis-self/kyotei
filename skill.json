@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4525,
+  "races": 4529,
   "fav_win": 0.574,
   "pick_hit": 0.257,
-  "pick_return": 0.783,
+  "pick_return": 0.782,
   "bet_races": 675,
   "bet_pnl": -18750
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1877,
-  "fav_win": 0.59,
-  "pick_hit": 0.268,
-  "pick_return": 0.815,
+  "races": 1881,
+  "fav_win": 0.589,
+  "pick_hit": 0.267,
+  "pick_return": 0.813,
   "bet_races": 299,
   "bet_pnl": -8150
  },
@@ -92,8 +92,8 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2089,
-  "fav_win": 0.706,
+  "races": 2090,
+  "fav_win": 0.705,
   "pick_hit": 0.307,
   "pick_return": 0.788,
   "bet_races": 392,
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1089,
+  "races": 1092,
   "fav_win": 0.386,
   "pick_hit": 0.179,
-  "pick_return": 0.807,
+  "pick_return": 0.805,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3947,
+  "races": 3948,
   "fav_win": 0.598,
   "pick_hit": 0.27,
   "pick_return": 0.791,
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 578,
+  "races": 581,
   "fav_win": 0.413,
-  "pick_hit": 0.171,
-  "pick_return": 0.725,
+  "pick_hit": 0.17,
+  "pick_return": 0.721,
   "bet_races": 42,
   "bet_pnl": -3150
  },
@@ -172,10 +172,10 @@
  {
   "axis": "場",
   "name": "福岡",
-  "races": 233,
-  "fav_win": 0.575,
-  "pick_hit": 0.249,
-  "pick_return": 0.736,
+  "races": 234,
+  "fav_win": 0.573,
+  "pick_hit": 0.248,
+  "pick_return": 0.733,
   "bet_races": 37,
   "bet_pnl": -820
  },
@@ -192,20 +192,20 @@
  {
   "axis": "場",
   "name": "常滑",
-  "races": 214,
-  "fav_win": 0.631,
-  "pick_hit": 0.252,
-  "pick_return": 0.696,
+  "races": 215,
+  "fav_win": 0.633,
+  "pick_hit": 0.251,
+  "pick_return": 0.693,
   "bet_races": 41,
   "bet_pnl": -2680
  },
  {
   "axis": "場",
   "name": "江戸川",
-  "races": 206,
-  "fav_win": 0.5,
-  "pick_hit": 0.189,
-  "pick_return": 0.749,
+  "races": 207,
+  "fav_win": 0.498,
+  "pick_hit": 0.188,
+  "pick_return": 0.745,
   "bet_races": 35,
   "bet_pnl": 890
  },
@@ -352,10 +352,10 @@
  {
   "axis": "場",
   "name": "三国",
-  "races": 151,
-  "fav_win": 0.517,
-  "pick_hit": 0.238,
-  "pick_return": 0.829,
+  "races": 152,
+  "fav_win": 0.513,
+  "pick_hit": 0.237,
+  "pick_return": 0.824,
   "bet_races": 24,
   "bet_pnl": 750
  },
