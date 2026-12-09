@@ -2,8 +2,8 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4569,
-  "fav_win": 0.575,
+  "races": 4571,
+  "fav_win": 0.574,
   "pick_hit": 0.258,
   "pick_return": 0.782,
   "bet_races": 677,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1921,
+  "races": 1923,
   "fav_win": 0.59,
   "pick_hit": 0.269,
-  "pick_return": 0.813,
+  "pick_return": 0.812,
   "bet_races": 301,
   "bet_pnl": -7910
  },
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1102,
-  "fav_win": 0.387,
+  "races": 1104,
+  "fav_win": 0.386,
   "pick_hit": 0.178,
-  "pick_return": 0.8,
+  "pick_return": 0.798,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 3980,
+  "races": 3981,
   "fav_win": 0.599,
   "pick_hit": 0.271,
   "pick_return": 0.792,
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 589,
-  "fav_win": 0.413,
-  "pick_hit": 0.17,
-  "pick_return": 0.717,
+  "races": 590,
+  "fav_win": 0.412,
+  "pick_hit": 0.169,
+  "pick_return": 0.716,
   "bet_races": 42,
   "bet_pnl": -3150
  },
@@ -211,6 +211,16 @@
  },
  {
   "axis": "場",
+  "name": "鳴門",
+  "races": 202,
+  "fav_win": 0.53,
+  "pick_hit": 0.272,
+  "pick_return": 0.902,
+  "bet_races": 12,
+  "bet_pnl": -570
+ },
+ {
+  "axis": "場",
   "name": "平和島",
   "races": 201,
   "fav_win": 0.478,
@@ -218,16 +228,6 @@
   "pick_return": 0.69,
   "bet_races": 25,
   "bet_pnl": -2620
- },
- {
-  "axis": "場",
-  "name": "鳴門",
-  "races": 201,
-  "fav_win": 0.532,
-  "pick_hit": 0.274,
-  "pick_return": 0.906,
-  "bet_races": 12,
-  "bet_pnl": -570
  },
  {
   "axis": "場",
@@ -312,10 +312,10 @@
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 168,
-  "fav_win": 0.554,
-  "pick_hit": 0.256,
-  "pick_return": 0.781,
+  "races": 169,
+  "fav_win": 0.55,
+  "pick_hit": 0.254,
+  "pick_return": 0.777,
   "bet_races": 29,
   "bet_pnl": -270
  },
