@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4635,
+  "races": 4636,
   "fav_win": 0.575,
   "pick_hit": 0.258,
-  "pick_return": 0.784,
+  "pick_return": 0.783,
   "bet_races": 681,
   "bet_pnl": -18910
  },
@@ -22,7 +22,7 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1987,
+  "races": 1988,
   "fav_win": 0.59,
   "pick_hit": 0.27,
   "pick_return": 0.815,
@@ -92,7 +92,7 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2136,
+  "races": 2137,
   "fav_win": 0.706,
   "pick_hit": 0.308,
   "pick_return": 0.788,
@@ -122,7 +122,7 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4035,
+  "races": 4036,
   "fav_win": 0.599,
   "pick_hit": 0.271,
   "pick_return": 0.792,
@@ -181,6 +181,16 @@
  },
  {
   "axis": "場",
+  "name": "丸亀",
+  "races": 228,
+  "fav_win": 0.553,
+  "pick_hit": 0.246,
+  "pick_return": 0.722,
+  "bet_races": 26,
+  "bet_pnl": -950
+ },
+ {
+  "axis": "場",
   "name": "常滑",
   "races": 227,
   "fav_win": 0.648,
@@ -188,16 +198,6 @@
   "pick_return": 0.68,
   "bet_races": 41,
   "bet_pnl": -2680
- },
- {
-  "axis": "場",
-  "name": "丸亀",
-  "races": 227,
-  "fav_win": 0.551,
-  "pick_hit": 0.247,
-  "pick_return": 0.725,
-  "bet_races": 26,
-  "bet_pnl": -950
  },
  {
   "axis": "場",
