@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4565,
+  "races": 4567,
   "fav_win": 0.575,
   "pick_hit": 0.258,
   "pick_return": 0.783,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 1917,
-  "fav_win": 0.591,
-  "pick_hit": 0.27,
-  "pick_return": 0.815,
+  "races": 1919,
+  "fav_win": 0.59,
+  "pick_hit": 0.269,
+  "pick_return": 0.814,
   "bet_races": 301,
   "bet_pnl": -7910
  },
@@ -112,10 +112,10 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1099,
-  "fav_win": 0.388,
+  "races": 1101,
+  "fav_win": 0.387,
   "pick_hit": 0.178,
-  "pick_return": 0.802,
+  "pick_return": 0.8,
   "bet_races": 27,
   "bet_pnl": -1620
  },
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 587,
-  "fav_win": 0.414,
+  "races": 589,
+  "fav_win": 0.413,
   "pick_hit": 0.17,
-  "pick_return": 0.72,
+  "pick_return": 0.717,
   "bet_races": 42,
   "bet_pnl": -3150
  },
@@ -231,6 +231,16 @@
  },
  {
   "axis": "場",
+  "name": "戸田",
+  "races": 197,
+  "fav_win": 0.452,
+  "pick_hit": 0.213,
+  "pick_return": 0.895,
+  "bet_races": 19,
+  "bet_pnl": -360
+ },
+ {
+  "axis": "場",
   "name": "びわこ",
   "races": 196,
   "fav_win": 0.556,
@@ -238,16 +248,6 @@
   "pick_return": 0.934,
   "bet_races": 28,
   "bet_pnl": -300
- },
- {
-  "axis": "場",
-  "name": "戸田",
-  "races": 196,
-  "fav_win": 0.454,
-  "pick_hit": 0.214,
-  "pick_return": 0.9,
-  "bet_races": 19,
-  "bet_pnl": -360
  },
  {
   "axis": "場",
@@ -322,10 +322,10 @@
  {
   "axis": "場",
   "name": "三国",
-  "races": 159,
-  "fav_win": 0.516,
-  "pick_hit": 0.239,
-  "pick_return": 0.827,
+  "races": 160,
+  "fav_win": 0.512,
+  "pick_hit": 0.237,
+  "pick_return": 0.822,
   "bet_races": 24,
   "bet_pnl": 750
  },
