@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4733,
+  "races": 4734,
   "fav_win": 0.578,
   "pick_hit": 0.26,
   "pick_return": 0.788,
@@ -22,7 +22,7 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2085,
+  "races": 2086,
   "fav_win": 0.596,
   "pick_hit": 0.274,
   "pick_return": 0.823,
@@ -102,10 +102,10 @@
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1403,
-  "fav_win": 0.525,
+  "races": 1404,
+  "fav_win": 0.526,
   "pick_hit": 0.245,
-  "pick_return": 0.755,
+  "pick_return": 0.754,
   "bet_races": 263,
   "bet_pnl": -4780
  },
@@ -122,7 +122,7 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4121,
+  "races": 4122,
   "fav_win": 0.601,
   "pick_hit": 0.273,
   "pick_return": 0.795,
@@ -221,6 +221,16 @@
  },
  {
   "axis": "場",
+  "name": "蒲郡",
+  "races": 206,
+  "fav_win": 0.607,
+  "pick_hit": 0.228,
+  "pick_return": 0.692,
+  "bet_races": 30,
+  "bet_pnl": -1350
+ },
+ {
+  "axis": "場",
   "name": "鳴門",
   "races": 205,
   "fav_win": 0.532,
@@ -228,16 +238,6 @@
   "pick_return": 0.914,
   "bet_races": 12,
   "bet_pnl": -570
- },
- {
-  "axis": "場",
-  "name": "蒲郡",
-  "races": 205,
-  "fav_win": 0.605,
-  "pick_hit": 0.229,
-  "pick_return": 0.695,
-  "bet_races": 30,
-  "bet_pnl": -1350
  },
  {
   "axis": "場",
