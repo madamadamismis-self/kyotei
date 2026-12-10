@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4704,
+  "races": 4706,
   "fav_win": 0.576,
   "pick_hit": 0.259,
   "pick_return": 0.784,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2056,
+  "races": 2058,
   "fav_win": 0.592,
-  "pick_hit": 0.27,
-  "pick_return": 0.814,
+  "pick_hit": 0.271,
+  "pick_return": 0.816,
   "bet_races": 308,
   "bet_pnl": -8610
  },
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2165,
+  "races": 2167,
   "fav_win": 0.706,
-  "pick_hit": 0.307,
-  "pick_return": 0.784,
+  "pick_hit": 0.308,
+  "pick_return": 0.786,
   "bet_races": 396,
   "bet_pnl": -13010
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4093,
+  "races": 4095,
   "fav_win": 0.6,
-  "pick_hit": 0.271,
-  "pick_return": 0.79,
+  "pick_hit": 0.272,
+  "pick_return": 0.791,
   "bet_races": 641,
   "bet_pnl": -15960
  },
@@ -272,10 +272,10 @@
  {
   "axis": "場",
   "name": "多摩川",
-  "races": 183,
-  "fav_win": 0.557,
-  "pick_hit": 0.268,
-  "pick_return": 0.794,
+  "races": 184,
+  "fav_win": 0.56,
+  "pick_hit": 0.272,
+  "pick_return": 0.805,
   "bet_races": 31,
   "bet_pnl": -470
  },
@@ -372,10 +372,10 @@
  {
   "axis": "場",
   "name": "児島",
-  "races": 105,
-  "fav_win": 0.495,
-  "pick_hit": 0.238,
-  "pick_return": 0.684,
+  "races": 106,
+  "fav_win": 0.5,
+  "pick_hit": 0.245,
+  "pick_return": 0.702,
   "bet_races": 24,
   "bet_pnl": -1810
  }
