@@ -2,7 +2,7 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4681,
+  "races": 4685,
   "fav_win": 0.575,
   "pick_hit": 0.258,
   "pick_return": 0.781,
@@ -22,7 +22,7 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2033,
+  "races": 2037,
   "fav_win": 0.591,
   "pick_hit": 0.27,
   "pick_return": 0.809,
@@ -92,7 +92,7 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2155,
+  "races": 2157,
   "fav_win": 0.706,
   "pick_hit": 0.307,
   "pick_return": 0.785,
@@ -112,19 +112,19 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1132,
+  "races": 1134,
   "fav_win": 0.39,
-  "pick_hit": 0.18,
-  "pick_return": 0.803,
+  "pick_hit": 0.181,
+  "pick_return": 0.804,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4076,
-  "fav_win": 0.599,
-  "pick_hit": 0.271,
+  "races": 4080,
+  "fav_win": 0.6,
+  "pick_hit": 0.272,
   "pick_return": 0.79,
   "bet_races": 639,
   "bet_pnl": -15760
@@ -202,10 +202,10 @@
  {
   "axis": "場",
   "name": "戸田",
-  "races": 209,
-  "fav_win": 0.459,
-  "pick_hit": 0.206,
-  "pick_return": 0.857,
+  "races": 210,
+  "fav_win": 0.462,
+  "pick_hit": 0.21,
+  "pick_return": 0.858,
   "bet_races": 19,
   "bet_pnl": -360
  },
@@ -262,10 +262,10 @@
  {
   "axis": "場",
   "name": "尼崎",
-  "races": 194,
-  "fav_win": 0.639,
-  "pick_hit": 0.309,
-  "pick_return": 0.827,
+  "races": 195,
+  "fav_win": 0.641,
+  "pick_hit": 0.313,
+  "pick_return": 0.834,
   "bet_races": 38,
   "bet_pnl": -1790
  },
@@ -312,20 +312,20 @@
  {
   "axis": "場",
   "name": "津",
-  "races": 174,
-  "fav_win": 0.598,
-  "pick_hit": 0.264,
-  "pick_return": 0.779,
+  "races": 175,
+  "fav_win": 0.594,
+  "pick_hit": 0.263,
+  "pick_return": 0.774,
   "bet_races": 35,
   "bet_pnl": -520
  },
  {
   "axis": "場",
   "name": "三国",
-  "races": 168,
-  "fav_win": 0.512,
-  "pick_hit": 0.244,
-  "pick_return": 0.833,
+  "races": 169,
+  "fav_win": 0.515,
+  "pick_hit": 0.243,
+  "pick_return": 0.828,
   "bet_races": 24,
   "bet_pnl": 750
  },
