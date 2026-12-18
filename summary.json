@@ -4,11 +4,11 @@
   "initial": 3370,
   "bankroll": 3170,
   "pnl": -200,
-  "in_play": 0,
+  "in_play": 100,
   "races_total": 156,
-  "races_settled": 45,
-  "races_bet": 2,
+  "races_settled": 49,
+  "races_bet": 3,
   "hits": 0,
-  "updated": "2026-12-18 12:06"
+  "updated": "2026-12-18 12:16"
  }
 ]
