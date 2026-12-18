@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 4896,
+  "races": 4899,
   "fav_win": 0.58,
   "pick_hit": 0.263,
-  "pick_return": 0.795,
+  "pick_return": 0.794,
   "bet_races": 693,
   "bet_pnl": -19960
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2248,
+  "races": 2251,
   "fav_win": 0.6,
   "pick_hit": 0.278,
-  "pick_return": 0.836,
+  "pick_return": 0.835,
   "bet_races": 317,
   "bet_pnl": -9360
  },
@@ -92,7 +92,7 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2270,
+  "races": 2271,
   "fav_win": 0.709,
   "pick_hit": 0.313,
   "pick_return": 0.798,
@@ -112,30 +112,30 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1181,
+  "races": 1183,
   "fav_win": 0.396,
   "pick_hit": 0.183,
-  "pick_return": 0.818,
+  "pick_return": 0.816,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4260,
+  "races": 4261,
   "fav_win": 0.604,
   "pick_hit": 0.276,
-  "pick_return": 0.804,
+  "pick_return": 0.803,
   "bet_races": 650,
   "bet_pnl": -16710
  },
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 636,
-  "fav_win": 0.42,
-  "pick_hit": 0.173,
-  "pick_return": 0.737,
+  "races": 638,
+  "fav_win": 0.418,
+  "pick_hit": 0.172,
+  "pick_return": 0.735,
   "bet_races": 43,
   "bet_pnl": -3250
  },
@@ -202,10 +202,10 @@
  {
   "axis": "場",
   "name": "江戸川",
-  "races": 219,
-  "fav_win": 0.502,
-  "pick_hit": 0.192,
-  "pick_return": 0.784,
+  "races": 220,
+  "fav_win": 0.5,
+  "pick_hit": 0.191,
+  "pick_return": 0.78,
   "bet_races": 35,
   "bet_pnl": 890
  },
@@ -292,10 +292,10 @@
  {
   "axis": "場",
   "name": "三国",
-  "races": 184,
-  "fav_win": 0.538,
-  "pick_hit": 0.266,
-  "pick_return": 0.88,
+  "races": 185,
+  "fav_win": 0.541,
+  "pick_hit": 0.265,
+  "pick_return": 0.875,
   "bet_races": 24,
   "bet_pnl": 750
  },
@@ -372,10 +372,10 @@
  {
   "axis": "場",
   "name": "児島",
-  "races": 113,
-  "fav_win": 0.504,
-  "pick_hit": 0.248,
-  "pick_return": 0.706,
+  "races": 114,
+  "fav_win": 0.5,
+  "pick_hit": 0.246,
+  "pick_return": 0.7,
   "bet_races": 25,
   "bet_pnl": -1910
  }
