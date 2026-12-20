@@ -2,8 +2,8 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5151,
-  "fav_win": 0.581,
+  "races": 5154,
+  "fav_win": 0.58,
   "pick_hit": 0.263,
   "pick_return": 0.795,
   "bet_races": 697,
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2503,
-  "fav_win": 0.599,
+  "races": 2506,
+  "fav_win": 0.598,
   "pick_hit": 0.276,
-  "pick_return": 0.833,
+  "pick_return": 0.832,
   "bet_races": 321,
   "bet_pnl": -9760
  },
@@ -92,10 +92,10 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2389,
-  "fav_win": 0.709,
-  "pick_hit": 0.311,
-  "pick_return": 0.793,
+  "races": 2391,
+  "fav_win": 0.708,
+  "pick_hit": 0.31,
+  "pick_return": 0.792,
   "bet_races": 403,
   "bet_pnl": -13710
  },
@@ -112,19 +112,19 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1247,
-  "fav_win": 0.398,
+  "races": 1248,
+  "fav_win": 0.397,
   "pick_hit": 0.188,
-  "pick_return": 0.83,
+  "pick_return": 0.829,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4478,
+  "races": 4480,
   "fav_win": 0.605,
-  "pick_hit": 0.276,
+  "pick_hit": 0.275,
   "pick_return": 0.802,
   "bet_races": 653,
   "bet_pnl": -17010
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 673,
-  "fav_win": 0.418,
+  "races": 674,
+  "fav_win": 0.417,
   "pick_hit": 0.177,
-  "pick_return": 0.751,
+  "pick_return": 0.749,
   "bet_races": 44,
   "bet_pnl": -3350
  },
@@ -152,10 +152,10 @@
  {
   "axis": "場",
   "name": "宮島",
-  "races": 283,
-  "fav_win": 0.594,
-  "pick_hit": 0.311,
-  "pick_return": 0.88,
+  "races": 284,
+  "fav_win": 0.592,
+  "pick_hit": 0.31,
+  "pick_return": 0.877,
   "bet_races": 42,
   "bet_pnl": -1770
  },
@@ -222,10 +222,10 @@
  {
   "axis": "場",
   "name": "尼崎",
-  "races": 231,
-  "fav_win": 0.641,
-  "pick_hit": 0.325,
-  "pick_return": 0.834,
+  "races": 232,
+  "fav_win": 0.638,
+  "pick_hit": 0.323,
+  "pick_return": 0.83,
   "bet_races": 39,
   "bet_pnl": -1890
  },
@@ -292,10 +292,10 @@
  {
   "axis": "場",
   "name": "津",
-  "races": 193,
-  "fav_win": 0.601,
-  "pick_hit": 0.259,
-  "pick_return": 0.777,
+  "races": 194,
+  "fav_win": 0.598,
+  "pick_hit": 0.258,
+  "pick_return": 0.773,
   "bet_races": 35,
   "bet_pnl": -520
  },
