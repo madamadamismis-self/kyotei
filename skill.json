@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5200,
+  "races": 5201,
   "fav_win": 0.581,
   "pick_hit": 0.263,
-  "pick_return": 0.795,
+  "pick_return": 0.796,
   "bet_races": 697,
   "bet_pnl": -20360
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2552,
-  "fav_win": 0.598,
+  "races": 2553,
+  "fav_win": 0.599,
   "pick_hit": 0.277,
-  "pick_return": 0.832,
+  "pick_return": 0.833,
   "bet_races": 321,
   "bet_pnl": -9760
  },
@@ -112,20 +112,20 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1255,
+  "races": 1256,
   "fav_win": 0.397,
-  "pick_hit": 0.187,
-  "pick_return": 0.831,
+  "pick_hit": 0.188,
+  "pick_return": 0.834,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4520,
+  "races": 4521,
   "fav_win": 0.605,
   "pick_hit": 0.276,
-  "pick_return": 0.801,
+  "pick_return": 0.802,
   "bet_races": 653,
   "bet_pnl": -17010
  },
@@ -302,10 +302,10 @@
  {
   "axis": "場",
   "name": "下関",
-  "races": 194,
-  "fav_win": 0.644,
-  "pick_hit": 0.351,
-  "pick_return": 1.04,
+  "races": 195,
+  "fav_win": 0.646,
+  "pick_hit": 0.354,
+  "pick_return": 1.06,
   "bet_races": 19,
   "bet_pnl": 720
  },
