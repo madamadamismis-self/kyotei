@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5215,
+  "races": 5218,
   "fav_win": 0.581,
   "pick_hit": 0.264,
-  "pick_return": 0.799,
+  "pick_return": 0.798,
   "bet_races": 697,
   "bet_pnl": -20360
  },
@@ -22,9 +22,9 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2567,
+  "races": 2570,
   "fav_win": 0.599,
-  "pick_hit": 0.279,
+  "pick_hit": 0.278,
   "pick_return": 0.838,
   "bet_races": 321,
   "bet_pnl": -9760
@@ -92,9 +92,9 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2428,
+  "races": 2430,
   "fav_win": 0.71,
-  "pick_hit": 0.313,
+  "pick_hit": 0.312,
   "pick_return": 0.798,
   "bet_races": 403,
   "bet_pnl": -13710
@@ -102,10 +102,10 @@
  {
   "axis": "本命の強さ",
   "name": "普通（45〜60%）",
-  "races": 1530,
-  "fav_win": 0.527,
+  "races": 1531,
+  "fav_win": 0.526,
   "pick_hit": 0.248,
-  "pick_return": 0.769,
+  "pick_return": 0.768,
   "bet_races": 267,
   "bet_pnl": -5030
  },
@@ -122,10 +122,10 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4534,
-  "fav_win": 0.606,
+  "races": 4537,
+  "fav_win": 0.605,
   "pick_hit": 0.277,
-  "pick_return": 0.805,
+  "pick_return": 0.804,
   "bet_races": 653,
   "bet_pnl": -17010
  },
@@ -142,10 +142,10 @@
  {
   "axis": "場",
   "name": "大村",
-  "races": 333,
-  "fav_win": 0.673,
-  "pick_hit": 0.285,
-  "pick_return": 0.747,
+  "races": 334,
+  "fav_win": 0.671,
+  "pick_hit": 0.284,
+  "pick_return": 0.745,
   "bet_races": 51,
   "bet_pnl": -40
  },
@@ -172,10 +172,10 @@
  {
   "axis": "場",
   "name": "蒲郡",
-  "races": 247,
-  "fav_win": 0.603,
-  "pick_hit": 0.235,
-  "pick_return": 0.727,
+  "races": 248,
+  "fav_win": 0.605,
+  "pick_hit": 0.234,
+  "pick_return": 0.724,
   "bet_races": 31,
   "bet_pnl": -1450
  },
@@ -292,10 +292,10 @@
  {
   "axis": "場",
   "name": "下関",
-  "races": 199,
-  "fav_win": 0.648,
-  "pick_hit": 0.362,
-  "pick_return": 1.076,
+  "races": 200,
+  "fav_win": 0.645,
+  "pick_hit": 0.36,
+  "pick_return": 1.071,
   "bet_races": 19,
   "bet_pnl": 720
  },
