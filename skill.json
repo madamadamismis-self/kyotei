@@ -2,10 +2,10 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5254,
+  "races": 5256,
   "fav_win": 0.582,
   "pick_hit": 0.265,
-  "pick_return": 0.8,
+  "pick_return": 0.801,
   "bet_races": 707,
   "bet_pnl": -19980
  },
@@ -22,10 +22,10 @@
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2606,
-  "fav_win": 0.601,
+  "races": 2608,
+  "fav_win": 0.6,
   "pick_hit": 0.28,
-  "pick_return": 0.841,
+  "pick_return": 0.842,
   "bet_races": 331,
   "bet_pnl": -9380
  },
@@ -112,17 +112,17 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1263,
+  "races": 1265,
   "fav_win": 0.398,
   "pick_hit": 0.188,
-  "pick_return": 0.831,
+  "pick_return": 0.833,
   "bet_races": 27,
   "bet_pnl": -1620
  },
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4566,
+  "races": 4567,
   "fav_win": 0.607,
   "pick_hit": 0.277,
   "pick_return": 0.806,
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 688,
+  "races": 689,
   "fav_win": 0.417,
-  "pick_hit": 0.179,
-  "pick_return": 0.762,
+  "pick_hit": 0.18,
+  "pick_return": 0.767,
   "bet_races": 45,
   "bet_pnl": -3110
  },
@@ -272,10 +272,10 @@
  {
   "axis": "場",
   "name": "びわこ",
-  "races": 209,
-  "fav_win": 0.555,
-  "pick_hit": 0.254,
-  "pick_return": 0.927,
+  "races": 210,
+  "fav_win": 0.552,
+  "pick_hit": 0.252,
+  "pick_return": 0.923,
   "bet_races": 28,
   "bet_pnl": -300
  },
@@ -342,10 +342,10 @@
  {
   "axis": "場",
   "name": "浜名湖",
-  "races": 176,
-  "fav_win": 0.608,
-  "pick_hit": 0.227,
-  "pick_return": 0.705,
+  "races": 177,
+  "fav_win": 0.605,
+  "pick_hit": 0.232,
+  "pick_return": 0.725,
   "bet_races": 37,
   "bet_pnl": -290
  },
