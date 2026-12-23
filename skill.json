@@ -2,22 +2,22 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5391,
+  "races": 5393,
   "fav_win": 0.584,
   "pick_hit": 0.267,
   "pick_return": 0.803,
-  "bet_races": 740,
-  "bet_pnl": -21780
+  "bet_races": 741,
+  "bet_pnl": -21880
  },
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2743,
+  "races": 2745,
   "fav_win": 0.603,
   "pick_hit": 0.283,
-  "pick_return": 0.844,
-  "bet_races": 364,
-  "bet_pnl": -11180
+  "pick_return": 0.845,
+  "bet_races": 365,
+  "bet_pnl": -11280
  },
  {
   "axis": "使ったモデル",
@@ -52,12 +52,12 @@
  {
   "axis": "買った券種",
   "name": "2連単",
-  "races": 287,
-  "fav_win": 0.631,
-  "pick_hit": 0.286,
-  "pick_return": 0.739,
-  "bet_races": 287,
-  "bet_pnl": -5020
+  "races": 288,
+  "fav_win": 0.628,
+  "pick_hit": 0.285,
+  "pick_return": 0.736,
+  "bet_races": 288,
+  "bet_pnl": -5120
  },
  {
   "axis": "買った券種",
@@ -92,12 +92,12 @@
  {
   "axis": "本命の強さ",
   "name": "堅い（本命60%以上）",
-  "races": 2517,
+  "races": 2519,
   "fav_win": 0.714,
-  "pick_hit": 0.317,
-  "pick_return": 0.806,
-  "bet_races": 431,
-  "bet_pnl": -14840
+  "pick_hit": 0.318,
+  "pick_return": 0.807,
+  "bet_races": 432,
+  "bet_pnl": -14940
  },
  {
   "axis": "本命の強さ",
@@ -122,12 +122,12 @@
  {
   "axis": "本命の枠",
   "name": "1号艇が本命",
-  "races": 4671,
+  "races": 4673,
   "fav_win": 0.61,
   "pick_hit": 0.28,
   "pick_return": 0.808,
-  "bet_races": 690,
-  "bet_pnl": -18630
+  "bet_races": 691,
+  "bet_pnl": -18730
  },
  {
   "axis": "本命の枠",
@@ -172,12 +172,12 @@
  {
   "axis": "場",
   "name": "丸亀",
-  "races": 257,
-  "fav_win": 0.545,
+  "races": 258,
+  "fav_win": 0.543,
   "pick_hit": 0.233,
-  "pick_return": 0.693,
-  "bet_races": 29,
-  "bet_pnl": -980
+  "pick_return": 0.69,
+  "bet_races": 30,
+  "bet_pnl": -1080
  },
  {
   "axis": "場",
@@ -192,10 +192,10 @@
  {
   "axis": "場",
   "name": "桐生",
-  "races": 253,
-  "fav_win": 0.518,
-  "pick_hit": 0.257,
-  "pick_return": 0.756,
+  "races": 254,
+  "fav_win": 0.52,
+  "pick_hit": 0.26,
+  "pick_return": 0.764,
   "bet_races": 12,
   "bet_pnl": -100
  },
