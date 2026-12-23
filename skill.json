@@ -2,20 +2,20 @@
  {
   "axis": "全体",
   "name": "全レース",
-  "races": 5360,
+  "races": 5361,
   "fav_win": 0.583,
-  "pick_hit": 0.266,
-  "pick_return": 0.803,
+  "pick_hit": 0.267,
+  "pick_return": 0.804,
   "bet_races": 736,
   "bet_pnl": -21080
  },
  {
   "axis": "使ったモデル",
   "name": "Fableモデル（11/15〜）",
-  "races": 2712,
+  "races": 2713,
   "fav_win": 0.602,
   "pick_hit": 0.283,
-  "pick_return": 0.845,
+  "pick_return": 0.847,
   "bet_races": 360,
   "bet_pnl": -10480
  },
@@ -112,10 +112,10 @@
  {
   "axis": "本命の強さ",
   "name": "混戦（45%未満）",
-  "races": 1298,
+  "races": 1299,
   "fav_win": 0.397,
-  "pick_hit": 0.188,
-  "pick_return": 0.831,
+  "pick_hit": 0.189,
+  "pick_return": 0.835,
   "bet_races": 27,
   "bet_pnl": -1620
  },
@@ -132,10 +132,10 @@
  {
   "axis": "本命の枠",
   "name": "2〜6号艇が本命",
-  "races": 717,
-  "fav_win": 0.413,
-  "pick_hit": 0.18,
-  "pick_return": 0.759,
+  "races": 718,
+  "fav_win": 0.414,
+  "pick_hit": 0.181,
+  "pick_return": 0.766,
   "bet_races": 50,
   "bet_pnl": -3150
  },
@@ -181,6 +181,16 @@
  },
  {
   "axis": "場",
+  "name": "丸亀",
+  "races": 250,
+  "fav_win": 0.544,
+  "pick_hit": 0.24,
+  "pick_return": 0.712,
+  "bet_races": 27,
+  "bet_pnl": -580
+ },
+ {
+  "axis": "場",
   "name": "蒲郡",
   "races": 250,
   "fav_win": 0.608,
@@ -188,16 +198,6 @@
   "pick_return": 0.731,
   "bet_races": 31,
   "bet_pnl": -1450
- },
- {
-  "axis": "場",
-  "name": "丸亀",
-  "races": 249,
-  "fav_win": 0.542,
-  "pick_hit": 0.237,
-  "pick_return": 0.691,
-  "bet_races": 27,
-  "bet_pnl": -580
  },
  {
   "axis": "場",
